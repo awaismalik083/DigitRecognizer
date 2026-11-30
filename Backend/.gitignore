@@ -1,0 +1,9 @@
+@"
+node_modules
+.next
+.env
+.env.local
+debug.png
+__pycache__
+uploads
+"@ | Out-File -Encoding utf8 .gitignore
